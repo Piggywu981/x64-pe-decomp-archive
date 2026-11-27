@@ -1,0 +1,48 @@
+INFO  Using log config file: jar:file:/D:/Program%20Files/ghidra_12.1.4_PUBLIC_20260921/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\PiggyWu\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\PiggyWu\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (512 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1733 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    G:\workspace\decomp-workspace\scripts_bigfunc2
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    D:\Program Files\ghidra_12.1.4_PUBLIC_20260921\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: G:\workspace\decomp-workspace\ghidra_project_decomp3\X64App (HeadlessAnalyzer)  
+INFO  Opening project: G:\workspace\decomp-workspace\ghidra_project_decomp3\X64App (HeadlessProject)  
+INFO  Removed old presave file: G:\workspace\decomp-workspace\ghidra_project_decomp3\X64App.rep\idata\00\~00000000.db\tmp10992979335385970784.ps (LocalBufferFile)  
+INFO  REPORT: Processing project file: /target_app_master.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: BigFunctionV7.java 'G:\workspace\decomp-workspace\findings\v4'  (HeadlessAnalyzer)  
+INFO  SCRIPT: G:\workspace\decomp-workspace\scripts_bigfunc2\BigFunctionV7.java (HeadlessAnalyzer)  
+INFO  BigFunctionV7.java> START 141f128f0 size=88196 timeout=0 UNLIMITED (GhidraScript)  
+INFO  BigFunctionV7.java> OK 141f128f0 size=88196 Cbytes=413223 secs=1055 styleOk=true optOk=true (GhidraScript)  
+INFO  BigFunctionV7.java> START 141f45850 size=129632 timeout=0 UNLIMITED (GhidraScript)  
+INFO  BigFunctionV7.java> OK 141f45850 size=129632 Cbytes=591744 secs=1404 styleOk=true optOk=true (GhidraScript)  
+INFO  BigFunctionV7.java> === BIGFUNC V7 DONE === (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /target_app_master.exe (HeadlessAnalyzer)  

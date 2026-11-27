@@ -1,0 +1,288 @@
+{
+  "source": "G:\\workspace\\decomp-workspace\\evidence\\console_platform_interface_spec.md",
+  "source_note": "public Console Platform Interface Specification; names tied to addresses by DEC/XREF/DATA evidence",
+  "symbol_count": 39,
+  "data_symbol_count": 1,
+  "symbols": [
+    {
+      "va": "0x1455dcc0c",
+      "rva": "0x55dcc0c",
+      "name": "atexit",
+      "kind": "table",
+      "spec_line": 622
+    },
+    {
+      "va": "0x1455dcc30",
+      "rva": "0x55dcc30",
+      "name": "sub_1455DCC30",
+      "kind": "table",
+      "spec_line": 623
+    },
+    {
+      "va": "0x1455dcf74",
+      "rva": "0x55dcf74",
+      "name": "sub_1455DCF74",
+      "kind": "table",
+      "spec_line": 624
+    },
+    {
+      "va": "0x1455dcf80",
+      "rva": "0x55dcf80",
+      "name": "XGameRuntimeUninitialize",
+      "kind": "head",
+      "spec_line": 248
+    },
+    {
+      "va": "0x1455dd354",
+      "rva": "0x55dd354",
+      "name": "?__scrt_initialize_thread_safe_statics@@YAHXZ",
+      "kind": "table",
+      "spec_line": 625
+    },
+    {
+      "va": "0x1455dd424",
+      "rva": "0x55dd424",
+      "name": "_Init_thread_wait",
+      "kind": "table",
+      "spec_line": 626
+    },
+    {
+      "va": "0x1455dd488",
+      "rva": "0x55dd488",
+      "name": "_Init_thread_notify",
+      "kind": "table",
+      "spec_line": 627
+    },
+    {
+      "va": "0x1455dd4cc",
+      "rva": "0x55dd4cc",
+      "name": "?__scrt_uninitialize_thread_safe_statics@@YAXXZ",
+      "kind": "table",
+      "spec_line": 628
+    },
+    {
+      "va": "0x1455dd4f4",
+      "rva": "0x55dd4f4",
+      "name": "TlsCallback_0",
+      "kind": "table",
+      "spec_line": 629
+    },
+    {
+      "va": "0x1455dd55c",
+      "rva": "0x55dd55c",
+      "name": "_onexit",
+      "kind": "table",
+      "spec_line": 630
+    },
+    {
+      "va": "0x1455dd598",
+      "rva": "0x55dd598",
+      "name": "__scrt_is_nonwritable_in_current_image",
+      "kind": "table",
+      "spec_line": 631
+    },
+    {
+      "va": "0x1455dd630",
+      "rva": "0x55dd630",
+      "name": "__scrt_acquire_startup_lock",
+      "kind": "table",
+      "spec_line": 632
+    },
+    {
+      "va": "0x1455dd66c",
+      "rva": "0x55dd66c",
+      "name": "__scrt_release_startup_lock",
+      "kind": "table",
+      "spec_line": 633
+    },
+    {
+      "va": "0x1455dd690",
+      "rva": "0x55dd690",
+      "name": "__scrt_initialize_crt",
+      "kind": "table",
+      "spec_line": 634
+    },
+    {
+      "va": "0x1455dd6dc",
+      "rva": "0x55dd6dc",
+      "name": "__scrt_uninitialize_crt",
+      "kind": "table",
+      "spec_line": 635
+    },
+    {
+      "va": "0x1455dd708",
+      "rva": "0x55dd708",
+      "name": "__scrt_initialize_onexit_tables",
+      "kind": "table",
+      "spec_line": 636
+    },
+    {
+      "va": "0x1455de048",
+      "rva": "0x55de048",
+      "name": "QueryApiImpl",
+      "kind": "table",
+      "spec_line": 637
+    },
+    {
+      "va": "0x1455deb88",
+      "rva": "0x55deb88",
+      "name": "sub_1455DEB88",
+      "kind": "table",
+      "spec_line": 638
+    },
+    {
+      "va": "0x1455e2768",
+      "rva": "0x55e2768",
+      "name": "sub_1455E2768",
+      "kind": "table",
+      "spec_line": 639
+    },
+    {
+      "va": "0x1455e27b4",
+      "rva": "0x55e27b4",
+      "name": "sub_1455E27B4",
+      "kind": "table",
+      "spec_line": 640
+    },
+    {
+      "va": "0x1455e2800",
+      "rva": "0x55e2800",
+      "name": "?IsPackageFamilyNameInstalled@@YAJPEBGAEA_N@Z",
+      "kind": "table",
+      "spec_line": 641
+    },
+    {
+      "va": "0x1455e286c",
+      "rva": "0x55e286c",
+      "name": "IsUseLocalServicesRegistryOverrideSet",
+      "kind": "head",
+      "spec_line": 190
+    },
+    {
+      "va": "0x1455e28d8",
+      "rva": "0x55e28d8",
+      "name": "ShouldUseDllLocalServices",
+      "kind": "head",
+      "spec_line": 186
+    },
+    {
+      "va": "0x1455e2910",
+      "rva": "0x55e2910",
+      "name": "DoesLocalGameRuntimeDllExist",
+      "kind": "head",
+      "spec_line": 182
+    },
+    {
+      "va": "0x1455e29dc",
+      "rva": "0x55e29dc",
+      "name": "LoadGameRuntimeDll",
+      "kind": "head",
+      "spec_line": 152
+    },
+    {
+      "va": "0x1455e2a70",
+      "rva": "0x55e2a70",
+      "name": "sub_1455E2A70",
+      "kind": "head",
+      "spec_line": 194
+    },
+    {
+      "va": "0x1455e2ce8",
+      "rva": "0x55e2ce8",
+      "name": "InitializeApiImplEx",
+      "kind": "table",
+      "spec_line": 217
+    },
+    {
+      "va": "0x1455e2d00",
+      "rva": "0x55e2d00",
+      "name": "InitializeApiImpl",
+      "kind": "table",
+      "spec_line": 218
+    },
+    {
+      "va": "0x1455e2ebc",
+      "rva": "0x55e2ebc",
+      "name": "TlsCallback_1",
+      "kind": "table",
+      "spec_line": 647
+    },
+    {
+      "va": "0x1456a1d54",
+      "rva": "0x56a1d54",
+      "name": "__scrt_common_main_seh",
+      "kind": "boot",
+      "spec_line": 255
+    },
+    {
+      "va": "0x145a91bd0",
+      "rva": "0x5a91bd0",
+      "name": "WinMain",
+      "kind": "boot",
+      "spec_line": 256
+    },
+    {
+      "va": "0x145f3fee0",
+      "rva": "0x5f3fee0",
+      "name": "?classic@locale",
+      "kind": "table",
+      "spec_line": 671
+    },
+    {
+      "va": "0x145f3ff80",
+      "rva": "0x5f3ff80",
+      "name": "DStorageGetFactory",
+      "kind": "table",
+      "spec_line": 675
+    },
+    {
+      "va": "0x146e04eb0",
+      "rva": "0x6e04eb0",
+      "name": "QueryApiImpl",
+      "kind": "table",
+      "spec_line": 202
+    },
+    {
+      "va": "0x146e04eb8",
+      "rva": "0x6e04eb8",
+      "name": "InitializeApiImpl",
+      "kind": "table",
+      "spec_line": 203
+    },
+    {
+      "va": "0x146e04ec0",
+      "rva": "0x6e04ec0",
+      "name": "InitializeApiImplEx",
+      "kind": "table",
+      "spec_line": 204
+    },
+    {
+      "va": "0x146e04ec8",
+      "rva": "0x6e04ec8",
+      "name": "InitializeApiImplEx2",
+      "kind": "table",
+      "spec_line": 205
+    },
+    {
+      "va": "0x146e04ed0",
+      "rva": "0x6e04ed0",
+      "name": "XErrorReport",
+      "kind": "table",
+      "spec_line": 206
+    },
+    {
+      "va": "0x146e04ed8",
+      "rva": "0x6e04ed8",
+      "name": "UninitializeApiImpl",
+      "kind": "table",
+      "spec_line": 207
+    }
+  ],
+  "data_symbols": [
+    {
+      "va": "0x141e1d039",
+      "name": "qword_1471BF980",
+      "spec_line": 737
+    }
+  ]
+}

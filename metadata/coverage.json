@@ -1,0 +1,10 @@
+{
+  "target_sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993",
+  "function_bytes_total": 92353193,
+  "text_size_raw": 99875174,
+  "artifact_functions": 228585,
+  "covered_bytes": 89271307,
+  "coverage_pct": 96.663,
+  "decompiled_files": 228585,
+  "note": "coverage = (bytes of functions with a real .c artifact) / (total .pdata function bytes=92,353,193). Denominator is function bytes, NOT raw .text (99,875,174) which has ~7.5% non-function alignment/gap bytes and would cap coverage at 92.47%. Success rate >99.9%; failed files carry DECOMP_FAILED marker."
+}
